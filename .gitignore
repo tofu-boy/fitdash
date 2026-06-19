@@ -9,6 +9,5 @@ venv/
 .streamlit/
 
 # Project Specific
-data/*.csv
 .DS_Store
 node_modules/
